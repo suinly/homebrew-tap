@@ -1,9 +1,9 @@
 class Kodrik < Formula
   desc "Personal AI companion for terminal, Telegram and browser"
   homepage "https://github.com/suinly/kodrik"
-  url "https://github.com/suinly/kodrik/releases/download/v0.10.0/kodrik-0.10.0-aarch64-apple-darwin.tar.gz"
-  version "0.10.0"
-  sha256 "16aa97fd71169eb3d9c4d1f2205043ab8ce6ad19d04f8e51aa8cadaac8c0d129"
+  url "https://github.com/suinly/kodrik/releases/download/v0.11.0/kodrik-0.11.0-aarch64-apple-darwin.tar.gz"
+  version "0.11.0"
+  sha256 "ffb2466c17ddee13aafcbec2be74cc4beded234c7299d4dfa06168895eeaca51"
   license "MIT"
 
   head do
@@ -63,7 +63,7 @@ class Kodrik < Formula
   end
 
   test do
-    expected_version = build.head? ? "kodrik " : "kodrik 0.10.0"
+    expected_version = build.head? ? "kodrik " : "kodrik 0.11.0"
     assert_match expected_version, shell_output("#{bin}/kodrik --version")
     result = JSON.parse(shell_output("#{bin}/kodrik invites list"))
     assert_empty result.fetch("invites")
